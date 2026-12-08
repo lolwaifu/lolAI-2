@@ -111,7 +111,7 @@ class MainActivity : AppCompatActivity() {
         append("Você: $userText\nIA: ")
 
         // Formato de chat do Gemma. Para Qwen/Llama, troque ou envie só o texto simples.
-        val prompt = "<start_of_turn>user\n$userText<end_of_turn>\n<start_of_turn>model\n"
+        val prompt = " "<|im_start|>user\n$userText<|im_end|>\n<|im_start|>assistant\n""
 
         model.generateResponseAsync(prompt) { partial, done ->
             runOnUiThread {
