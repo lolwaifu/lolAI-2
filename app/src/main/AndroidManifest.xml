@@ -4,7 +4,7 @@
     <application
         android:label="Chat Local"
         android:largeHeap="true"
-        android:theme="@style/Theme.AppCompat.Light.DarkActionBar">
+        android:theme="@style/AppTheme">
 
         <uses-native-library
             android:name="libOpenCL.so"
